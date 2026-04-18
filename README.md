@@ -3,7 +3,7 @@
 A simple flashcard-based quiz application built using **React** and **Tailwind CSS**.  
 Users can go through questions, reveal answers, and navigate between cards.
 
-🌐 **Live Demo:**  
+🌐 **[Project Url](https://roadmap.sh/projects/flash-cards):**  
 https://flash-card-iota-ten.vercel.app
 
 ---
